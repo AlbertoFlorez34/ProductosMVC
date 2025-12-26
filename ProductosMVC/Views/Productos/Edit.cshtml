@@ -1,0 +1,11 @@
+﻿@model ProductosMVC.Models.Producto
+
+<h2>Editar Producto</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+    <input asp-for="Nombre" />
+    <input asp-for="Precio" />
+    <input asp-for="Stock" />
+    <button type="submit">Guardar</button>
+</form>

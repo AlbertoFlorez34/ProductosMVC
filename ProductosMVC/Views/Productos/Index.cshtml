@@ -1,0 +1,27 @@
+﻿@model List<ProductosMVC.Models.Producto>
+
+<h2>Productos</h2>
+
+<a asp-action="Create">Nuevo producto</a>
+
+<table border="1">
+    <tr>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Acciones</th>
+    </tr>
+
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Nombre</td>
+            <td>@p.Precio</td>
+            <td>@p.Stock</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@p.Id">Editar</a> |
+                <a asp-action="Delete" asp-route-id="@p.Id">Eliminar</a>
+            </td>
+        </tr>
+    }
+</table>
